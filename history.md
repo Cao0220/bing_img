@@ -7698,3 +7698,6 @@
 ----------------
 ![2026-12-07-0](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg)
 ![2026-12-07-1](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg)
+2026-12-08
+----------------
+![2026-12-08-0](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg)

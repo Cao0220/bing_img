@@ -7726,3 +7726,6 @@
 ----------------
 ![2026-12-16-0](https://www.bing.com/th?id=OHR.BigSurWild_ROW7599844202_UHD.jpg)
 ![2026-12-16-1](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg)
+2026-12-17
+----------------
+![2026-12-17-0](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg)

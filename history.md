@@ -7777,3 +7777,7 @@
 2026-12-31
 ----------------
 ![2026-12-31-0](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)
+2027-01-01
+----------------
+![2027-01-01-0](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg)
+![2027-01-01-1](https://www.bing.com/th?id=OHR.CapodannoTorino_IT-IT1367942406_UHD.jpg)
